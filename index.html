@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#21170f">
+<title>تلفزيون أبو بيان الشماخي القديم 1960</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Changa:wght@400;500;600;700;800&family=Special+Elite&display=swap');
+:root{--wood:#6b3d20;--wood2:#351d12;--gold:#d6ad65;--cream:#ead8ad;--ink:#1a120d;--red:#a63825;--green:#8b9b68}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--cream);font-family:Changa,system-ui;background:radial-gradient(ellipse at 50% 20%,#59402a 0,#21170f 55%,#100c09 100%);padding:22px 14px 40px}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.15;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E")}
+header{text-align:center;margin:0 auto 22px;max-width:900px} .eyebrow{font:12px 'Special Elite';letter-spacing:4px;color:var(--gold)}h1{font:clamp(29px,6vw,54px) 'Special Elite',serif;letter-spacing:2px;margin:8px 0;color:#f0d6a1;text-shadow:0 3px 0 #442817,0 0 22px #d6ad6544;direction:ltr}header p{margin:0;color:#c2a77b;font-size:14px}
+.tv-wrap{max-width:1000px;margin:auto;filter:drop-shadow(0 25px 28px #0009)}
+.tv-case{position:relative;padding:clamp(17px,3vw,30px);border:7px solid #29170f;border-radius:34px 34px 48px 48px;background:linear-gradient(135deg,#93603a,#60381f 22%,#422515 48%,#7a4b2a 70%,#321b11);box-shadow:inset 0 0 0 2px #c18a4c66,inset 0 0 28px #120904,0 8px 0 #1b100a}
+.tv-case:after{content:"";position:absolute;inset:8px;border:1px solid #d6ad6544;border-radius:25px 25px 39px 39px;pointer-events:none}
+.top-mark{text-align:center;font:13px 'Special Elite';letter-spacing:4px;color:#e0bd7b;text-shadow:0 2px 2px #1b0e08;margin:0 0 15px}
+.tv-body{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:18px;align-items:stretch}
+.screen-frame{padding:13px;border-radius:30px;background:linear-gradient(145deg,#17110d,#60442d 16%,#20140d 45%,#74502e 75%,#170e09);box-shadow:inset 0 0 0 2px #b68a51,0 4px 12px #000a}
+.screen{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:48% / 8%;background:#050806;box-shadow:inset 0 0 28px #000,0 0 0 4px #100c08;display:flex;align-items:center;justify-content:center}
+.screen iframe,.screen video{width:100%;height:100%;border:0;position:absolute;inset:0;background:#000;object-fit:contain}
+.screen:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,#0000 0 2px,#0005 3px 4px),radial-gradient(ellipse at center,#0000 45%,#0009 100%);mix-blend-mode:multiply}
+.screen-glow{position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 35px #8fbd8c22;z-index:2}
+.static{position:absolute;inset:0;z-index:3;background:#000;opacity:0;pointer-events:none;overflow:hidden;filter:grayscale(1)}
+.static.on{opacity:1;animation:tvSnowFlicker .075s steps(2,end) infinite}
+.static:before{content:"";position:absolute;inset:-15%;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.92' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:180px 180px;opacity:.98;animation:tvSnowMove .12s steps(3,end) infinite;image-rendering:pixelated}
+.static:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.2) 0 1px,rgba(0,0,0,.25) 1px 2px,transparent 2px 4px),radial-gradient(ellipse at center,transparent 35%,rgba(0,0,0,.55) 100%);mix-blend-mode:screen;opacity:.75}
+@keyframes tvSnowMove{0%{transform:translate(0,0)}25%{transform:translate(-2%,1%)}50%{transform:translate(1%,-2%)}75%{transform:translate(2%,2%)}100%{transform:translate(-1%,0)}}
+@keyframes tvSnowFlicker{0%,100%{opacity:1}50%{opacity:.84}}
+.screen-label{position:absolute;z-index:4;inset:auto 10px 12px;display:flex;justify-content:space-between;gap:8px;font:11px 'Special Elite';color:#d7e5c4;text-shadow:0 1px 3px #000;direction:ltr}
+.no-signal{position:absolute;z-index:1;text-align:center;color:#c6d4b4;font:clamp(13px,2vw,19px) 'Special Elite';letter-spacing:2px;text-shadow:0 0 10px #b5d8a0;direction:ltr}
+.side-panel{border-radius:18px;background:linear-gradient(145deg,#2b1b11,#100b07);padding:16px 12px;box-shadow:inset 0 0 0 2px #a8753e, inset 0 0 18px #000;display:flex;flex-direction:column;align-items:center;gap:13px}
+.brand{font:12px 'Special Elite';color:var(--gold);letter-spacing:2px}
+.channel-display{width:100%;background:#111a12;border:2px solid #9b7846;border-radius:7px;padding:8px;text-align:center;color:#a9c18c;font:18px 'Special Elite';box-shadow:inset 0 0 12px #000}
+.channel-display small{display:block;font:10px Changa;color:#81936b;margin-top:3px}
+.knob-row{display:flex;gap:12px;justify-content:center;width:100%}
+.knob{width:54px;height:54px;border-radius:50%;border:4px solid #21140d;background:repeating-conic-gradient(#c7a16a 0 8deg,#6d4929 8deg 16deg);box-shadow:0 3px 5px #000,inset 0 0 0 5px #704a2a;position:relative;cursor:pointer}
+.knob:after{content:"";position:absolute;width:4px;height:17px;background:#f0d6a1;top:3px;left:50%;transform:translateX(-50%);border-radius:4px}
+.knob:active{transform:rotate(25deg)}
+.knob-caption{font-size:10px;color:#c4a777;text-align:center;margin-top:-9px}
+.control-btn{font-family:Changa;border:1px solid #d2ad72;border-radius:6px;background:linear-gradient(#a56b3d,#5c351e);color:#ffe4b2;padding:7px 12px;cursor:pointer;box-shadow:0 3px 0 #24130b;width:100%;font-weight:700}
+.control-btn:active{transform:translateY(2px);box-shadow:0 1px 0 #24130b}
+.power{background:linear-gradient(#b64c35,#70271c);border-color:#df9474}
+.status-led{width:8px;height:8px;border-radius:50%;background:#7a251b;box-shadow:0 0 5px #a22;margin-left:6px;display:inline-block}.status-led.live{background:#8fe08b;box-shadow:0 0 9px #8fe08b}
+.tuning{width:100%;font:10px 'Special Elite';color:#b99b6a;text-align:center;direction:ltr}
+.grille{height:46px;width:100%;border-radius:5px;background:repeating-linear-gradient(0deg,#0d0906 0 2px,#9c7042 2px 3px,#21140c 3px 5px);opacity:.7}
+.base{height:17px;width:80%;margin:auto;background:linear-gradient(#3a2113,#160d08);border-radius:0 0 8px 8px}
+.below{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:17px 5px 0;color:#c6a879;font-size:12px;flex-wrap:wrap}
+.channel-area{max-width:1000px;margin:25px auto 0;background:#1b120d;border:1px solid #8a6037;border-radius:15px;padding:17px;box-shadow:0 10px 30px #0005}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:13px}.section-head h2{font-size:18px;margin:0;color:#e8c88f}.section-head span{font:11px 'Special Elite';color:#9e8157;direction:ltr}
+.channels{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px}
+.channel{border:1px solid #76512f;background:linear-gradient(140deg,#392416,#21140d);color:#e8d0a4;border-radius:8px;padding:10px;text-align:right;cursor:pointer;font-family:Changa;transition:.15s}
+.channel:hover,.channel.active{border-color:#e0bb77;background:linear-gradient(140deg,#634025,#352012);transform:translateY(-2px)}
+.channel b{display:block;font-size:13px}.channel small{display:block;color:#b99a6c;font-size:10px}
+.footer{text-align:center;color:#806849;font:10px 'Special Elite';letter-spacing:2px;margin:20px auto 0;direction:ltr}
+.note{font-size:12px;color:#bba47f;line-height:1.9;margin:12px 0 0}
+a{color:#e2c18b}
+@media(max-width:680px){body{padding:14px 9px 30px}.tv-body{grid-template-columns:1fr}.side-panel{display:grid;grid-template-columns:1fr 1fr;gap:10px}.brand,.channel-display,.grille,.tuning{grid-column:span 2}.knob-row{grid-column:span 2}.knob-caption{display:none}.screen-frame{padding:8px}.tv-case{border-radius:24px;padding:14px}.screen{border-radius:38% / 7%}.below{font-size:10px}}
+
+/* Ten selectable vintage television cabinet designs */
+.model-area{max-width:1000px;margin:18px auto 0;background:#1b120d;border:1px solid #8a6037;border-radius:15px;padding:17px;box-shadow:0 10px 30px #0005}
+.models{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}
+.model-choice{border:1px solid #76512f;background:linear-gradient(145deg,#392416,#21140d);color:#ead8ad;border-radius:10px;padding:10px 8px;cursor:pointer;font-family:Changa;text-align:center;transition:.18s}
+.model-choice:hover,.model-choice.active{border-color:#e0bb77;background:linear-gradient(145deg,#634025,#352012);transform:translateY(-2px);box-shadow:0 0 0 2px #d6ad6533}
+.mini-tv{height:54px;width:78px;margin:0 auto 7px;border:5px solid var(--mini-edge,#382015);border-radius:10px;background:linear-gradient(135deg,var(--mini-a,#98613a),var(--mini-b,#3b2115));box-shadow:inset 0 0 0 2px #d5aa6a55,0 3px 4px #0008;position:relative}
+.mini-tv:before{content:"";position:absolute;left:7px;top:7px;width:42px;height:29px;border-radius:45% / 12%;background:radial-gradient(ellipse,#23352b,#070b09 75%);border:2px solid #b18b57}
+.mini-tv:after{content:"";position:absolute;right:5px;top:12px;width:9px;height:9px;border-radius:50%;background:#c9a36b;box-shadow:0 14px 0 -1px #c9a36b}
+.model-choice b{display:block;font-size:12px}.model-choice small{display:block;color:#b99a6c;font-size:10px}
+.tv-case{transition:background .25s,border-radius .25s,filter .25s}
+.tv-case.model-1{--cab-a:#98633d;--cab-b:#3c2115}
+.tv-case.model-2{--cab-a:#b17b4b;--cab-b:#57321e;border-radius:24px 24px 38px 38px}
+.tv-case.model-3{--cab-a:#57402c;--cab-b:#211a13;border-radius:12px}
+.tv-case.model-4{--cab-a:#8d4c2e;--cab-b:#35160f;border-radius:42px 42px 28px 28px}
+.tv-case.model-5{--cab-a:#c49a61;--cab-b:#63452b;border-radius:18px}
+.tv-case.model-6{--cab-a:#6c7470;--cab-b:#252b29;border-radius:16px;border-color:#1b211f}
+.tv-case.model-7{--cab-a:#9a8b69;--cab-b:#49402e;border-radius:30px 30px 12px 12px}
+.tv-case.model-8{--cab-a:#70472e;--cab-b:#25170f;border-radius:55px 55px 35px 35px}
+.tv-case.model-9{--cab-a:#a66e42;--cab-b:#422818;border-radius:8px}
+.tv-case.model-10{--cab-a:#4e382b;--cab-b:#17110d;border-radius:28px 28px 50px 50px;border-width:10px}
+.tv-case[class*="model-"]{background:linear-gradient(135deg,var(--cab-a),var(--cab-b) 48%,var(--cab-a) 80%,#21130c)}
+.model-area .section-head{margin-bottom:12px}
+@media(max-width:680px){.model-area{padding:13px}.models{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+.model-area{display:block!important;visibility:visible!important;max-width:1000px;margin:18px auto 22px;background:#24170f;border:2px solid #c49a61;border-radius:15px;padding:16px;box-shadow:0 8px 24px #0008}
+.model-area .section-head h2{color:#ffe0a3;font-size:20px}
+.models{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:11px}
+.model-choice{display:block!important;min-height:112px;border:2px solid #9b7147;background:linear-gradient(145deg,#49301d,#21140d);color:#fff0cb;border-radius:11px;padding:9px 6px;cursor:pointer;font-family:Changa;text-align:center}
+.model-choice.active{border-color:#ffe09b;background:linear-gradient(145deg,#77502c,#382313);box-shadow:0 0 0 3px #f3cf8055}
+.model-choice b{display:block;font-size:12px;margin-top:5px}
+.model-choice small{display:block;color:#e1bd83;font-size:10px}
+.mini-tv{display:block;height:51px;width:78px;margin:0 auto 5px;border:5px solid var(--mini-edge,#382015);border-radius:10px;background:linear-gradient(135deg,var(--mini-a),var(--mini-b));box-shadow:inset 0 0 0 2px #d5aa6a55,0 3px 4px #0008;position:relative}
+.mini-tv:before{content:"";position:absolute;left:5px;top:5px;width:42px;height:27px;border-radius:45% / 12%;background:radial-gradient(ellipse,#23352b,#070b09 75%);border:2px solid #b18b57}
+.mini-tv:after{content:"";position:absolute;right:4px;top:9px;width:8px;height:8px;border-radius:50%;background:#c9a36b;box-shadow:0 13px 0 -1px #c9a36b}
+@media(max-width:680px){.model-area{margin:12px 3px;padding:12px}.models{grid-template-columns:repeat(2,minmax(0,1fr))}.model-choice{min-height:106px}.model-area .section-head{display:block}.model-area .section-head span{display:block;margin-top:5px}}
+
+
+.model-area{display:block!important;max-width:1000px;margin:16px auto 20px;padding:0;background:transparent;border:0;box-shadow:none}
+.model-toggle{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 18px;border:2px solid #d0a365;border-radius:12px;background:linear-gradient(145deg,#684326,#24150c);color:#ffe5b4;font:bold 17px Changa;cursor:pointer;box-shadow:0 5px 16px #0008}
+.model-toggle:active{transform:translateY(1px)}
+.model-options{margin-top:10px;padding:15px;background:#24170f;border:1px solid #a77b4b;border-radius:13px;box-shadow:0 8px 22px #0008}
+.model-options[hidden]{display:none!important}
+.model-options .models{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.model-options .model-choice{min-height:110px}
+@media(max-width:680px){.model-area{margin:12px 3px}.model-toggle{font-size:15px;padding:13px}.model-options{padding:10px}.model-options .models{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+</style>
+</head>
+<body>
+<header>
+ <div class="eyebrow">EST. 1960 · THE GOLDEN AGE OF TELEVISION</div>
+ <h1>تلفزيون أبو بيان الشماخي</h1>
+ <p>عد بالزمن إلى أيام التلفزيون الخشبي والصورة الأنبوبية</p>
+</header>
+
+<section class="model-area" id="tv-model-picker">
+ <button type="button" class="model-toggle" id="modelToggle" aria-expanded="false" aria-controls="modelOptions">
+  <span>📺 اختيار شكل التلفزيون</span><span id="modelChevron">＋</span>
+ </button>
+ <div class="model-options" id="modelOptions" hidden>
+  <div class="section-head"><h2>اختر واحداً من 10 تلفزيونات قديمة</h2><span>اضغط على الشكل للتبديل</span></div>
+  <div class="models"><button type="button" class="model-choice active" onclick="selectModel(0)" aria-label="اختيار خشبي كلاسيكي">
+      <span class="mini-tv" style="--mini-a:#98633d;--mini-b:#3c2115"></span>
+      <b>1. خشبي كلاسيكي</b><small>CLASSIC WALNUT</small>
+    </button><button type="button" class="model-choice" onclick="selectModel(1)" aria-label="اختيار خشب ذهبي">
+      <span class="mini-tv" style="--mini-a:#b17b4b;--mini-b:#57321e"></span>
+      <b>2. خشب ذهبي</b><small>GOLDEN OAK</small>
+    </button><button type="button" class="model-choice" onclick="selectModel(2)" aria-label="اختيار صندوق مربع">
+      <span class="mini-tv" style="--mini-a:#57402c;--mini-b:#211a13"></span>
+      <b>3. صندوق مربع</b><small>SQUARE CABINET</small>
+    </button><button type="button" class="model-choice" onclick="selectModel(3)" aria-label="اختيار طراز الخمسينات">
+      <span class="mini-tv" style="--mini-a:#8d4c2e;--mini-b:#35160f"></span>
+      <b>4. طراز الخمسينات</b><small>RETRO 1950s</small>
+    </button><button type="button" class="model-choice" onclick="selectModel(4)" aria-label="اختيار خشب فاتح">
+      <span class="mini-tv" style="--mini-a:#c49a61;--mini-b:#63452b"></span>
+      <b>5. خشب فاتح</b><small>LIGHT WOOD</small>
+    </button><button type="button" class="model-choice" onclick="selectModel(5)" aria-label="اختيار معدني قديم">
+      <span class="mini-tv" style="--mini-a:#6c7470;--mini-b:#252b29"></span>
+      <b>6. معدني قديم</b><small>VINTAGE METAL</small>
+    </button><button type="button" class="model-choice" onclick="selectModel(6)" aria-label="اختيار عاجي كلاسيكي">
+      <span class="mini-tv" style="--mini-a:#9a8b69;--mini-b:#49402e"></span>
+      <b>7. عاجي كلاسيكي</b><small>IVORY CONSOLE</small>
+    </button><button type="button" class="model-choice" onclick="selectModel(7)" aria-label="اختيار دائري عتيق">
+      <span class="mini-tv" style="--mini-a:#70472e;--mini-b:#25170f"></span>
+      <b>8. دائري عتيق</b><small>ROUNDED RETRO</small>
+    </button><button type="button" class="model-choice" onclick="selectModel(8)" aria-label="اختيار راديو وتلفزيون">
+      <span class="mini-tv" style="--mini-a:#a66e42;--mini-b:#422818"></span>
+      <b>9. راديو وتلفزيون</b><small>RADIO TV</small>
+    </button><button type="button" class="model-choice" onclick="selectModel(9)" aria-label="اختيار سينما منزلية 1960">
+      <span class="mini-tv" style="--mini-a:#4e382b;--mini-b:#17110d"></span>
+      <b>10. سينما منزلية 1960</b><small>GRAND 1960</small>
+    </button></div>
+  <p class="note">يمكنك فتح هذا الزر في أي وقت واختيار شكل آخر.</p>
+ </div>
+</section>
+
+<main class="tv-wrap">
+ <section class="tv-case">
+  <div class="top-mark">★ تلفزيون أبو بيان الشماخي · 1960 ★</div>
+  <div class="tv-body">
+   <div class="screen-frame">
+    <div class="screen" id="screen">
+     <div class="no-signal" id="welcome">PLEASE SELECT A CHANNEL<br><br>CHANNEL 1960</div>
+     <video id="player" controls playsinline autoplay></video>
+     <div class="static" id="static"></div><div class="screen-glow"></div>
+     <div class="screen-label"><span id="screen-channel">CH 00</span><span id="screen-state">NO SIGNAL</span></div>
+    </div>
+   </div>
+   <aside class="side-panel">
+    <div class="brand" id="brandName">أبو بيان الشماخي · 1960</div>
+    <div class="channel-display"><span id="display-number">00</span><small id="display-name">STANDBY</small></div>
+    <div class="knob-row">
+     <button class="knob" id="prev" aria-label="القناة السابقة"></button>
+     <button class="knob" id="next" aria-label="القناة التالية"></button>
+    </div>
+    <div class="knob-caption">◀ CHANNEL ▶</div>
+    <button class="control-btn" id="prevBtn">CH − المحطة السابقة</button>
+    <button class="control-btn" id="nextBtn">CH + المحطة التالية</button>
+    <button class="control-btn power" id="power"><span class="status-led" id="led"></span> تشغيل / إيقاف</button>
+    <button class="control-btn" id="openOfficial">فتح البث الرسمي ↗</button>
+    <div class="tuning">VOLUME · TUNING · 1960</div>
+    <div class="grille"></div>
+   </aside>
+  </div>
+  <div class="below"><span>◉ ANALOG SIGNAL · MONO SOUND</span><span id="clock">ON AIR · 1960</span><span>MADE FOR NOSTALGIA</span></div>
+ </section>
+ <div class="base"></div>
+</main>
+
+
+<section class="channel-area">
+ <div class="section-head"><h2>قائمة المحطات</h2><span>SELECT YOUR STATION</span></div>
+ <div class="channels" id="channels"></div>
+ <p class="note">لإضافة القنوات: ابحث في الكود عن const stations، ثم اكتب اسم كل قناة ورابط البث المباشر الخاص بها في خانة url المقابلة. استخدم رابط بث مباشر بصيغة M3U8 لكل قناة، وليس رابط صفحة موقع أو ملف M3U يحتوي عدة قنوات. يجب أن يسمح مصدر البث بالتشغيل داخل المتصفح.</p>
+</section>
+<div class="footer">تلفزيون أبو بيان الشماخي · ذكريات التلفزيون القديم · 1960</div>
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+<script>
+const stations = [
+  // اكتب اسم القناة ورابط البث المباشر الخاص بها في كل سطر
+  {name:"القناة 1",short:"CHANNEL 01",country:"M3U8",url:"https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8?utm_source=chatgpt.com"},
+  {name:"القناة 2",short:"CHANNEL 02",country:"M3U8",url:"https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8"},
+  {name:"القناة 3",short:"CHANNEL 03",country:"M3U8",url:"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8"},
+  {name:"القناة 4",short:"CHANNEL 04",country:"M3U8",url:"https://cnbc-live.akamaized.net/cnbc/master.m3u8"},
+  {name:"القناة 5",short:"CHANNEL 05",country:"M3U8",url:"https://live-news.asharq.com/asharq.m3u8"},
+  {name:"القناة 6",short:"CHANNEL 06",country:"M3U8",url:"https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8"},
+  {name:"القناة 7",short:"CHANNEL 07",country:"M3U8",url:"https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8"},
+  {name:"القناة 8",short:"CHANNEL 08",country:"M3U8",url:"https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8"},
+  {name:"القناة 9",short:"CHANNEL 09",country:"M3U8",url:"https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8"}
+];
+let current=0, powered=true, audioCtx=null, hls=null;
+const $=id=>document.getElementById(id);
+let staticNoiseSource=null;
+function sound(type="zap"){
+ try{
+  audioCtx ||= new (window.AudioContext||window.webkitAudioContext)();
+  if(audioCtx.state==="suspended") audioCtx.resume();
+  const t=audioCtx.currentTime;
+  if(type==="click"){
+   const o=audioCtx.createOscillator(),g=audioCtx.createGain();
+   o.type="square";o.frequency.setValueAtTime(850,t);o.frequency.exponentialRampToValueAtTime(430,t+.045);
+   g.gain.setValueAtTime(.045,t);g.gain.exponentialRampToValueAtTime(.001,t+.055);
+   o.connect(g);g.connect(audioCtx.destination);o.start(t);o.stop(t+.06);
+  }else{
+   if(staticNoiseSource){try{staticNoiseSource.stop()}catch(e){} staticNoiseSource=null;}
+   const duration=4,len=Math.floor(audioCtx.sampleRate*duration);
+   const buffer=audioCtx.createBuffer(1,len,audioCtx.sampleRate),data=buffer.getChannelData(0);
+   for(let i=0;i<len;i++){const crackle=Math.random()>.965?1.8:1;data[i]=(Math.random()*2-1)*.72*crackle;}
+   const noise=audioCtx.createBufferSource();noise.buffer=buffer;
+   const filter=audioCtx.createBiquadFilter();filter.type="lowpass";filter.frequency.value=6200;
+   const gain=audioCtx.createGain();
+   gain.gain.setValueAtTime(.0001,t);gain.gain.linearRampToValueAtTime(.20,t+.08);
+   gain.gain.setValueAtTime(.20,t+3.72);gain.gain.linearRampToValueAtTime(.0001,t+4);
+   noise.connect(filter);filter.connect(gain);gain.connect(audioCtx.destination);
+   noise.start(t);noise.stop(t+4);staticNoiseSource=noise;
+   noise.onended=()=>{if(staticNoiseSource===noise)staticNoiseSource=null;};
+  }
+ }catch(e){}
+}
+function renderList(){
+ $("channels").innerHTML="";
+ stations.forEach((s,i)=>{
+  const b=document.createElement("button");b.className="channel"+(i===current?" active":"");
+  b.innerHTML=`<b>${String(i+1).padStart(2,"0")} · ${s.name}</b><small>${s.country}</small>`;
+  b.onclick=()=>tune(i);$("channels").appendChild(b);
+ });
+}
+function stopStream(){
+ const video=$("player");
+ if(hls){hls.destroy();hls=null;}
+ video.pause();video.removeAttribute("src");video.load();
+}
+function playStream(url){
+ const video=$("player");stopStream();
+ if(window.Hls && Hls.isSupported()){
+  hls=new Hls();hls.loadSource(url);hls.attachMedia(video);
+  hls.on(Hls.Events.MANIFEST_PARSED,()=>video.play().catch(()=>{}));
+  hls.on(Hls.Events.ERROR,(event,data)=>{if(data.fatal)$("screen-state").textContent="STREAM ERROR";});
+ }else if(video.canPlayType("application/vnd.apple.mpegurl")){
+  video.src=url;video.play().catch(()=>{});
+ }else{
+  $("welcome").style.display="block";
+  $("welcome").innerHTML="THIS BROWSER DOES NOT SUPPORT<br><br>THIS STREAM FORMAT";
+  $("screen-state").textContent="UNSUPPORTED FORMAT";
+ }
+}
+let tuneTimer=null;
+function tune(i){
+ if(!powered)return;
+ current=(i+stations.length)%stations.length;
+ sound("zap");
+ if(tuneTimer) clearTimeout(tuneTimer);
+ $("static").classList.add("on");
+ stopStream();
+ $("welcome").style.display="block";
+ $("welcome").innerHTML="SEARCHING FOR SIGNAL<br><br>ANALOG TUNING...";
+ const s=stations[current];
+ $("display-number").textContent=String(current+1).padStart(2,"0");
+ $("display-name").textContent=s.short;
+ $("screen-channel").textContent="CH "+String(current+1).padStart(2,"0");
+ $("screen-state").textContent="STATIC · 4 SEC";
+ $("clock").textContent="TUNING · "+String(current+1).padStart(2,"0");
+ renderList();
+ tuneTimer=setTimeout(()=>{
+  $("static").classList.remove("on");
+  if(!powered)return;
+  if(s.url && s.url.trim()){
+   playStream(s.url.trim());
+   $("welcome").style.display="none";
+   $("screen-state").textContent="LOADING STREAM";
+  }else{
+   stopStream();
+   $("welcome").style.display="block";
+   $("welcome").innerHTML="ADD THIS CHANNEL'S M3U8 LINK<br><br>IN THE STATIONS LIST";
+   $("screen-state").textContent="NO STREAM LINK";
+  }
+  $("clock").textContent="ON AIR · "+String(current+1).padStart(2,"0");
+ },4000);
+}
+const tvModels=[
+ {name:"خشبي كلاسيكي",detail:"Classic Walnut",cls:"model-1"},
+ {name:"خشب ذهبي",detail:"Golden Oak",cls:"model-2"},
+ {name:"صندوق مربع",detail:"Square Cabinet",cls:"model-3"},
+ {name:"طراز الخمسينات",detail:"Retro 1950s",cls:"model-4"},
+ {name:"خشب فاتح",detail:"Light Wood",cls:"model-5"},
+ {name:"معدني قديم",detail:"Vintage Metal",cls:"model-6"},
+ {name:"عاجي كلاسيكي",detail:"Ivory Console",cls:"model-7"},
+ {name:"دائري عتيق",detail:"Rounded Retro",cls:"model-8"},
+ {name:"راديو وتلفزيون",detail:"Radio TV",cls:"model-9"},
+ {name:"سينما منزلية 1960",detail:"Grand 1960",cls:"model-10"}
+];
+function renderModels(){
+ const wrap=$("models");wrap.innerHTML="";
+ tvModels.forEach((m,i)=>{
+  const b=document.createElement("button");
+  b.className="model-choice"+(i===0?" active":"");
+  b.innerHTML=`<span class="mini-tv" style="--mini-a:${["#98633d","#b17b4b","#57402c","#8d4c2e","#c49a61","#6c7470","#9a8b69","#70472e","#a66e42","#4e382b"][i]};--mini-b:${["#3c2115","#57321e","#211a13","#35160f","#63452b","#252b29","#49402e","#25170f","#422818","#17110d"][i]}"></span><b>${m.name}</b><small>${m.detail}</small>`;
+  b.onclick=()=>selectModel(i);
+  wrap.appendChild(b);
+ });
+}
+const modelToggle=$("modelToggle"), modelOptions=$("modelOptions");
+modelToggle.addEventListener("click",()=>{
+ const opening=modelOptions.hidden;
+ modelOptions.hidden=!opening;
+ modelToggle.setAttribute("aria-expanded",String(opening));
+ $("modelChevron").textContent=opening?"－":"＋";
+ sound("click");
+});
+function selectModel(i){
+ const cabinet=document.querySelector(".tv-case");
+ cabinet.className="tv-case "+tvModels[i].cls;
+ document.querySelectorAll(".model-choice").forEach((b,n)=>b.classList.toggle("active",n===i));
+ $("brandName").textContent="أبو بيان الشماخي · "+tvModels[i].detail;
+ sound("click");
+}
+function togglePower(){
+ powered=!powered;sound("click");
+ if(tuneTimer){clearTimeout(tuneTimer);tuneTimer=null;}
+ $("led").classList.toggle("live",powered);
+ if(powered){$("screen").style.background="#050806";$("welcome").style.display="block";$("welcome").innerHTML="PLEASE SELECT A CHANNEL<br><br>CHANNEL 1960";tune(current);}
+ else{stopStream();$("static").classList.remove("on");$("welcome").style.display="none";$("screen-state").textContent="POWER OFF";$("display-name").textContent="STANDBY";$("led").classList.remove("live");}
+}
+$("next").onclick=$("nextBtn").onclick=()=>tune(current+1);
+$("prev").onclick=$("prevBtn").onclick=()=>tune(current-1);
+$("power").onclick=togglePower;
+$("openOfficial").onclick=()=>{sound("click");if(stations[current].url)window.open(stations[current].url,"_blank","noopener");};
+$("screen").addEventListener("click",()=>{});
+$("led").classList.add("live");renderList();tune(0);
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowUp"){tune(current+1)}if(e.key==="ArrowLeft"||e.key==="ArrowDown"){tune(current-1)}});
+</script>
+</body></html>
